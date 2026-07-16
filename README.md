@@ -203,8 +203,4 @@ Karena data disimpan di Redis, nilai counter tetap tersimpan selama Redis masih 
 
 ## Author
 
-Nama : Rihan Khairi
-
-Mata Kuliah : Topik Khusus
-
-Program Studi : Teknologi Informasi
+Khairii
